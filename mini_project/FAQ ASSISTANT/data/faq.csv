@@ -1,0 +1,51 @@
+faq_id,category,question,answer,last_updated
+FAQ001,Admissions,How can I apply for admission?,Students can apply for admission through the college admission portal.,2026-12-01
+FAQ002,Admissions,What documents are required for admission?,"Students need their academic certificates, transfer certificate, identity proof and photographs.",2026-12-01
+FAQ003,Admissions,Can I apply for admission online?,"Yes, students can submit their admission applications through the online portal.",2026-12-01
+FAQ004,Admissions,Is there an entrance examination?,Entrance examination requirements depend on the selected course.,2026-12-01
+FAQ005,Admissions,How can I check my admission status?,Students can check their admission status through the college admission portal.,2026-12-01
+FAQ006,Fees,How can I pay my college fees?,Students can pay fees through the approved online payment portal or college accounts office.,2026-12-01
+FAQ007,Fees,Can I pay fees in installments?,Installment payment options are subject to college approval.,2026-12-01
+FAQ008,Fees,Where can I get my fee receipt?,Fee receipts can be downloaded from the student portal after successful payment.,2026-12-01
+FAQ009,Fees,What should I do if my online fee payment fails?,Contact the accounts office with your transaction details if payment fails.,2026-12-01
+FAQ010,Fees,Are scholarships available?,Scholarship information is available through the college scholarship office.,2026-12-01
+FAQ011,Hostel,How can I apply for hostel accommodation?,Students can apply for hostel accommodation through the hostel administration office.,2026-12-01
+FAQ012,Hostel,Are separate hostels available for boys and girls?,Hostel accommodation arrangements are managed according to college policies.,2026-12-01
+FAQ013,Hostel,Is food provided in the hostel?,Hostel dining facilities are available according to the institution's arrangements.,2026-12-01
+FAQ014,Hostel,Whom should I contact for hostel complaints?,Students can contact the hostel warden for accommodation-related complaints.,2026-12-01
+FAQ015,Hostel,Can visitors enter the hostel?,Visitors must follow the hostel visitor rules and obtain required permission.,2026-12-01
+FAQ016,Exams,Where can I find the examination timetable?,The examination timetable is published on the student portal.,2026-12-01
+FAQ017,Exams,How can I download my hall ticket?,Students can download their hall tickets through the examination portal.,2026-12-01
+FAQ018,Exams,What happens if I miss an examination?,Students should contact the examination office to understand the applicable rules.,2026-12-01
+FAQ019,Exams,How can I check my examination results?,Examination results are published through the student results portal.,2026-12-01
+FAQ020,Exams,How can I apply for revaluation?,Students can apply for revaluation through the examination office within the announced period.,2026-12-01
+FAQ021,Library,What are the library opening hours?,Students can check the library notice board or student portal for current opening hours.,2026-12-01
+FAQ022,Library,How can I borrow books from the library?,Students can borrow books using their valid college library identity card.,2026-12-01
+FAQ023,Library,Can I renew a borrowed book?,Book renewal is subject to library rules and availability.,2026-12-01
+FAQ024,Library,What happens if I lose a library book?,Students should report lost books to the librarian and follow the replacement policy.,2026-12-01
+FAQ025,Library,Can I access digital learning resources?,Digital learning resources may be available through the college library portal.,2026-12-01
+FAQ026,Transport,Does the college provide bus facilities?,Students can contact the transport office for information about available bus facilities.,2026-12-01
+FAQ027,Transport,How can I apply for a college bus pass?,Students can apply for a bus pass through the college transport office.,2026-12-01
+FAQ028,Transport,Can I change my bus route?,Route changes must be requested through the transport office and are subject to availability.,2026-12-01
+FAQ029,Transport,Whom should I contact about a delayed college bus?,Students should contact the transport coordinator for bus delay information.,2026-12-01
+FAQ030,Transport,Are bus facilities available for all students?,Bus facility availability depends on routes and seat capacity.,2026-12-01
+FAQ031,Placements,Does the college provide placement assistance?,The placement cell provides career guidance and placement assistance to eligible students.,2026-12-01
+FAQ032,Placements,How can I register for campus placements?,Students can register through the college placement cell.,2026-12-01
+FAQ033,Placements,Are internships available for students?,The placement cell shares internship opportunities when available.,2026-12-01
+FAQ034,Placements,How can I prepare for placement interviews?,"Students can attend placement training sessions and practise aptitude, technical and communication skills.",2026-12-01
+FAQ035,Placements,Where can I get placement updates?,Placement announcements are shared through the placement cell and student communication channels.,2026-12-01
+FAQ036,Attendance,How can I check my attendance?,Students can check attendance records through the student portal.,2026-12-01
+FAQ037,Attendance,Whom should I contact if my attendance is incorrect?,Students should contact the concerned subject faculty to report attendance errors.,2026-12-01
+FAQ038,Attendance,Can I apply for attendance correction?,Attendance correction requests should be submitted to the concerned faculty with supporting details.,2026-12-01
+FAQ039,Attendance,Where can I find attendance rules?,Attendance rules are available in the student handbook and academic regulations.,2026-12-01
+FAQ040,Attendance,Will I receive an attendance shortage notification?,Students should monitor attendance through the student portal and college announcements.,2026-12-01
+FAQ041,Student Services,How can I obtain a bonafide certificate?,Students can request a bonafide certificate through the student administration office.,2026-12-01
+FAQ042,Student Services,How can I get a transfer certificate?,Students should submit a transfer certificate request to the college administration office.,2026-12-01
+FAQ043,Student Services,How can I update my contact details?,Students can request contact detail updates through the student administration office.,2026-12-01
+FAQ044,Student Services,Where can I get my student identity card?,Students can collect their identity cards from the student administration office.,2026-12-01
+FAQ045,Student Services,How can I report a lost identity card?,Students should report a lost identity card to the student administration office.,2026-12-01
+FAQ046,General,Where can I find important college announcements?,Important announcements are shared through the college notice board and student portal.,2026-12-01
+FAQ047,General,How can I contact the college office?,Students can contact the college office through the official communication channels.,2026-12-01
+FAQ048,General,Is there a student grievance system?,Students can submit grievances through the college student grievance cell.,2026-12-01
+FAQ049,General,Where can I find the academic calendar?,The academic calendar is published on the student portal.,2026-12-01
+FAQ050,General,Whom should I contact for general student support?,Students can contact the student support office for general assistance.,2026-12-01
